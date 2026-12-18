@@ -1,10 +1,16 @@
 # Hi, I'm Yue Duan
 
-I'm a PhD student at **HUST**, working on embodied AI, robot learning, and safety-critical control.
+I'm a PhD student at **HUST** studying embodied AI, robot learning, and safety-critical control.
 
 My research focuses on enabling robots to learn from multimodal observations, reason about their environment, and execute actions safely in the physical world.
 
 I also explore large language models, AI agents, and developer tools.
+
+## Featured project
+
+**[Awesome Safe Embodied AI](https://github.com/Nommie00/Awesome-Safe-Embodied-AI)** · [Interactive site](https://nommie00.github.io/Awesome-Safe-Embodied-AI/) · [中文导读](https://github.com/Nommie00/Awesome-Safe-Embodied-AI/blob/main/guide/zh.md)
+
+I built this bilingual research index to explore how robot safety claims hold up in physical experiments. You can [trace guarantees to hardware trials](https://nommie00.github.io/Awesome-Safe-Embodied-AI/#research?topic=matrix) or [compare how SafeVLA and SafeManip measure risk](https://nommie00.github.io/Awesome-Safe-Embodied-AI/#papers?compare=2503.03480,2605.12386).
 
 ## Research interests
 
